@@ -1,6 +1,6 @@
 # Dinosaur City 🦖
 
-![Capa do Jogo](./Cover.png)
+![Capa do Jogo](./cover.png)
 
 Este é o meu projeto final da **Semana 0** do curso **CS50: Introduction to Computer Science** de Harvard. O objetivo foi criar um jogo interativo utilizando a linguagem visual Scratch para demonstrar conceitos de lógica de programação.
 
