@@ -28,9 +28,6 @@ Desenvolvido inteiramente no **Scratch**, este projeto aplica conceitos fundamen
 * **Eventos:** Para gatilhos de início e fim de jogo.
 
 ---
-Desenvolvido por **Ocimar Jr**
-
-<br>
 
 <details>
 <summary>🇺🇸 Click here for English version</summary>
@@ -91,3 +88,14 @@ Sviluppato interamente in **Scratch**, questo progetto applica concetti fondamen
 * **Eventi:** Per attivare l'inizio e la fine del gioco.
 
 </details>
+
+---
+<div align="center">
+
+![Scratch](https://img.shields.io/badge/Scratch-4D97FF?style=for-the-badge&logo=scratch&logoColor=white)
+![Game Dev](https://img.shields.io/badge/Game_Dev-black?style=for-the-badge&logo=unity&logoColor=white)
+![CS50](https://img.shields.io/badge/CS50-Harvard-A51C30?style=for-the-badge)
+
+**Desenvolvido por Ocimar Jr** 🚀
+
+</div>
